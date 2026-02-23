@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Zevon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .login-container {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 400px;
+            padding: 40px;
+            animation: slideIn 0.5s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .login-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .login-header h1 {
+            color: #d4af37;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+        }
+
+        .login-header p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #d4af37;
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background: #d4af37;
+            color: #1a1a1a;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .login-btn:hover {
+            background: #e5c158;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .login-btn:active {
+            transform: translateY(0);
+        }
+
+        .error-message {
+            background: #fee;
+            color: #c33;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+            display: none;
+        }
+
+        .demo-info {
+            background: #f0f0f0;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-top: 1.5rem;
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .demo-info h5 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .demo-info p {
+            margin: 0.3rem 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <h1>✨ ZEVON</h1>
+            <p>Admin Panel</p>
+        </div>
+
+        <div class="error-message" id="errorMessage"></div>
+
+        <form id="loginForm" onsubmit="handleLogin(event)">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter password" required>
+            </div>
+
+            <button type="submit" class="login-btn">
+                <i class="fas fa-sign-in-alt"></i> Login
+            </button>
+        </form>
+
+        <div class="demo-info">
+            <h5>🔑 Demo Credentials:</h5>
+            <p><strong>Username:</strong> admin</p>
+            <p><strong>Password:</strong> zevon123</p>
+        </div>
+    </div>
+
+    <script>
+        // Initialize admin credentials
+        function initializeAdmin() {
+            const adminExists = localStorage.getItem('adminUser');
+            if (!adminExists) {
+                localStorage.setItem('adminUser', JSON.stringify({
+                    username: 'admin',
+                    password: 'zevon123'
+                }));
+            }
+        }
+
+        // Initialize products and messages on first load
+        function initializeData() {
+            const productsExist = localStorage.getItem('zevonProducts');
+            if (!productsExist) {
+                const defaultProducts = [
+                    {
+                        id: 1,
+                        name: 'Designer Car Frame - Gold',
+                        category: 'car-frames',
+                        price: 1499,
+                        description: 'Premium gold-plated car frame with elegant design.',
+                        image: 'fas fa-car'
+                    },
+                    {
+                        id: 2,
+                        name: 'Crystal Car Frame',
+                        category: 'car-frames',
+                        price: 1799,
+                        description: 'Stunning crystal embellished car frame.',
+                        image: 'fas fa-car'
+                    },
+                    {
+                        id: 3,
+                        name: 'Emerald Elegance Necklace',
+                        category: 'jewelry',
+                        price: 4999,
+                        description: 'Handcrafted emerald and gold necklace.',
+                        image: 'fas fa-gem'
+                    },
+                    {
+                        id: 4,
+                        name: 'Diamond Bracelet Collection',
+                        category: 'jewelry',
+                        price: 7999,
+                        description: 'Exquisite diamond bracelet with premium quality.',
+                        image: 'fas fa-gem'
+                    }
+                ];
+                localStorage.setItem('zevonProducts', JSON.stringify(defaultProducts));
+            }
+
+            const messagesExist = localStorage.getItem('zevonMessages');
+            if (!messagesExist) {
+                localStorage.setItem('zevonMessages', JSON.stringify([]));
+            }
+        }
+
+        // Handle login
+        function handleLogin(event) {
+            event.preventDefault();
+
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            const errorDiv = document.getElementById('errorMessage');
+
+            const admin = JSON.parse(localStorage.getItem('adminUser'));
+
+            if (username === admin.username && password === admin.password) {
+                localStorage.setItem('isAdminLoggedIn', 'true');
+                window.location.href = 'admin-dashboard.html';
+            } else {
+                errorDiv.textContent = '❌ Invalid username or password. Please try again.';
+                errorDiv.style.display = 'block';
+                document.getElementById('password').value = '';
+            }
+        }
+
+        // Initialize on page load
+        window.addEventListener('DOMContentLoaded', () => {
+            initializeAdmin();
+            initializeData();
+        });
+    </script>
+</body>
+</html>
