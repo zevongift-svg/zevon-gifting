@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zevon - Luxury Gifting Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>✨ ZEVON</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Luxury Gifting Redefined</h2>
+            <p>Elevate Every Moment with Zevon's Exclusive Collection</p>
+            <button class="cta-btn" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                Explore Collection
+            </button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Our Collections</h2>
+            <div class="products-grid" id="homeProductsGrid">
+                <!-- Products will be loaded dynamically from admin panel -->
+            </div>
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="products.html" class="view-all-btn">
+                    <span>Explore Full Catalog</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Zevon</h2>
+            <div class="about-content">
+                <div class="about-header">
+                    <p class="about-intro">Zevon is your premier destination for luxury gifting experiences. We specialize in elegant car frames and jewelry collections that add a touch of sophistication to every occasion.</p>
+                    <p class="about-sub">Based in Mukkam, Calicut, we bring years of expertise in curating the finest gift selections for our discerning customers.</p>
+                </div>
+
+                <h3 class="features-title">Why Choose Zevon?</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h4>Premium Quality</h4>
+                        <p>Handpicked products with exceptional craftsmanship</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-sparkles"></i>
+                        </div>
+                        <h4>Exclusive Designs</h4>
+                        <p>Unique and limited edition collections</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <h4>Beautiful Packaging</h4>
+                        <p>Elegantly wrapped for the perfect gifting experience</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h4>Fast Delivery</h4>
+                        <p>Quick and reliable shipping to your doorstep</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-pen-fancy"></i>
+                        </div>
+                        <h4>Personalization</h4>
+                        <p>Custom engraving and personalized options available</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h4>Made with Love</h4>
+                        <p>Every product crafted with passion and care</p>
+                    </div>
+                </div>
+
+                <div class="about-cta">
+                    <h3>Ready to Find the Perfect Gift?</h3>
+                    <p>Explore our exclusive collection today</p>
+                    <a href="products.html" class="view-all-btn">
+                        <span>Browse Our Collection</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:zevon.gift@gmail.com">zevon.gift@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Mukkam, Calicut<br>Kerala, India</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fab fa-instagram"></i>
+                        <div>
+                            <h4>Follow Us</h4>
+                            <p><a href="https://instagram.com/_zevon._8" target="_blank">@_zevon._8</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <h3>Send us a Message</h3>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Zevon</h4>
+                    <p>Your trusted partner for luxury gifting</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/_zevon._8" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:zevon.gift@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zevon. All rights reserved. | Mukkam, Calicut | <a href="admin.html" style="color: var(--primary-color); text-decoration: none;">Admin Panel</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        let lastHomeProductCount = 0;
+
+        // Load products from admin panel on home page
+        window.addEventListener('DOMContentLoaded', () => {
+            loadHomeProducts();
+            
+            // Check for product changes every 2 seconds
+            setInterval(checkHomeProductUpdates, 2000);
+        });
+
+        function checkHomeProductUpdates() {
+            const products = JSON.parse(localStorage.getItem('zevonProducts')) || [];
+            
+            // If product count changed, reload
+            if (products.length !== lastHomeProductCount) {
+                lastHomeProductCount = products.length;
+                loadHomeProducts();
+            }
+        }
+
+        function loadHomeProducts() {
+            const products = JSON.parse(localStorage.getItem('zevonProducts')) || [];
+            const grid = document.getElementById('homeProductsGrid');
+
+            lastHomeProductCount = products.length;
+
+            if (products.length > 0) {
+                // Show first 3 products on home page
+                grid.innerHTML = '';
+                products.slice(0, 3).forEach(product => {
+                    const iconClass = product.image || (product.category === 'jewelry' ? 'fas fa-gem' : product.category === 'gift-sets' ? 'fas fa-gift' : 'fas fa-car');
+                    const bgClass = product.category === 'jewelry' ? 'jewelry' : product.category === 'gift-sets' ? 'gift-set' : 'car-frame';
+                    
+                    const card = document.createElement('div');
+                    card.className = 'product-card';
+                    
+                    // Check if image is a data URL (uploaded image) or icon
+                    let imageHtml;
+                    if (product.image && product.image.startsWith('data:')) {
+                        imageHtml = `<img src="${product.image}" style="width: 100%; height: 100%; object-fit: cover;">`;
+                    } else {
+                        imageHtml = `<i class="${iconClass}"></i>`;
+                    }
+                    
+                    card.innerHTML = `
+                        <div class="product-image ${bgClass}" style="position: relative; overflow: hidden;">
+                            ${imageHtml}
+                        </div>
+                        <h3>${product.name}</h3>
+                        <p>${product.description.substring(0, 60)}...</p>
+                        <div class="price-tag">₹${product.price.toLocaleString()}</div>
+                    `;
+                    grid.appendChild(card);
+                });
+            } else {
+                // Show default products if none exist
+                const defaultHTML = `
+                    <div class="product-card">
+                        <div class="product-image car-frame">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3>Premium Car Frames</h3>
+                        <p>Elegantly designed car frames to personalize your vehicle. Perfect for car enthusiasts and collectors.</p>
+                        <div class="price-tag">Starting from ₹999</div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image jewelry">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h3>Elegant Jewelry</h3>
+                        <p>Handcrafted jewelry collection featuring sophisticated designs. Perfect for special occasions and everyday elegance.</p>
+                        <div class="price-tag">Starting from ₹2,499</div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image gift-set">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <h3>Luxury Gift Sets</h3>
+                        <p>Curated gift sets combining our finest car frames and jewelry selections. Perfectly packaged for gifting.</p>
+                        <div class="price-tag">Starting from ₹4,999</div>
+                    </div>
+                `;
+                grid.innerHTML = defaultHTML;
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Zevon Luxury Gifting</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>✨ ZEVON</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-content">
+            <h1>Our Exclusive Collection</h1>
+            <p>Discover the finest selection of luxury gifts</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-page">
+        <div class="container">
+            <!-- Filter Options -->
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="car-frames">Car Frames</button>
+                <button class="filter-btn" data-filter="jewelry">Jewelry</button>
+                <button class="filter-btn" data-filter="gift-sets">Gift Sets</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-list">
+                <!-- Car Frames -->
+                <div class="product-item" data-category="car-frames">
+                    <div class="product-img">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Designer Car Frame - Gold</h3>
+                    <p class="category-badge">Car Frames</p>
+                    <p class="description">Premium gold-plated car frame with elegant design. Perfect for luxury vehicle owners.</p>
+                    <p class="price">₹1,499</p>
+                    <button class="add-btn" onclick="addToCart('Designer Car Frame - Gold', 1499)">Add to Cart</button>
+                </div>
+
+                <div class="product-item" data-category="car-frames">
+                    <div class="product-img">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Crystal Car Frame</h3>
+                    <p class="category-badge">Car Frames</p>
+                    <p class="description">Stunning crystal embellished car frame with personalization options available.</p>
+                    <p class="price">₹1,799</p>
+                    <button class="add-btn" onclick="addToCart('Crystal Car Frame', 1799)">Add to Cart</button>
+                </div>
+
+                <div class="product-item" data-category="car-frames">
+                    <div class="product-img">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Vintage Elegance Car Frame</h3>
+                    <p class="category-badge">Car Frames</p>
+                    <p class="description">Classic vintage-style car frame with intricate detailing. A timeless accessory.</p>
+                    <p class="price">₹1,299</p>
+                    <button class="add-btn" onclick="addToCart('Vintage Elegance Car Frame', 1299)">Add to Cart</button>
+                </div>
+
+                <!-- Jewelry -->
+                <div class="product-item" data-category="jewelry">
+                    <div class="product-img jewelry-img">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Emerald Elegance Necklace</h3>
+                    <p class="category-badge">Jewelry</p>
+                    <p class="description">Handcrafted emerald and gold necklace. The perfect statement piece for any occasion.</p>
+                    <p class="price">₹4,999</p>
+                    <button class="add-btn" onclick="addToCart('Emerald Elegance Necklace', 4999)">Add to Cart</button>
+                </div>
+
+                <div class="product-item" data-category="jewelry">
+                    <div class="product-img jewelry-img">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Diamond Bracelet Collection</h3>
+                    <p class="category-badge">Jewelry</p>
+                    <p class="description">Exquisite diamond bracelet with premium quality stones. Luxury at its finest.</p>
+                    <p class="price">₹7,999</p>
+                    <button class="add-btn" onclick="addToCart('Diamond Bracelet Collection', 7999)">Add to Cart</button>
+                </div>
+
+                <div class="product-item" data-category="jewelry">
+                    <div class="product-img jewelry-img">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Pearl & Gold Earrings</h3>
+                    <p class="category-badge">Jewelry</p>
+                    <p class="description">Elegant pearl earrings set in 24K gold. Timeless beauty and sophistication.</p>
+                    <p class="price">₹3,499</p>
+                    <button class="add-btn" onclick="addToCart('Pearl & Gold Earrings', 3499)">Add to Cart</button>
+                </div>
+
+                <!-- Gift Sets -->
+                <div class="product-item" data-category="gift-sets">
+                    <div class="product-img gift-img">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Premium Duo Gift Set</h3>
+                    <p class="category-badge">Gift Sets</p>
+                    <p class="description">Luxury combination of Car Frame + Jewelry piece. Beautifully packaged gift.</p>
+                    <p class="price">₹7,999</p>
+                    <button class="add-btn" onclick="addToCart('Premium Duo Gift Set', 7999)">Add to Cart</button>
+                </div>
+
+                <div class="product-item" data-category="gift-sets">
+                    <div class="product-img gift-img">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Deluxe Collection Gift Box</h3>
+                    <p class="category-badge">Gift Sets</p>
+                    <p class="description">Complete luxury gift set with multiple jewelry pieces and premium packaging.</p>
+                    <p class="price">₹12,999</p>
+                    <button class="add-btn" onclick="addToCart('Deluxe Collection Gift Box', 12999)">Add to Cart</button>
+                </div>
+
+                <div class="product-item" data-category="gift-sets">
+                    <div class="product-img gift-img">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Special Occasion Gift Package</h3>
+                    <p class="category-badge">Gift Sets</p>
+                    <p class="description">Curated selection for anniversaries, engagements, and special celebrations.</p>
+                    <p class="price">₹9,999</p>
+                    <button class="add-btn" onclick="addToCart('Special Occasion Gift Package', 9999)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Can't Find What You're Looking For?</h2>
+            <p>Contact us for custom orders and personalized gifts</p>
+            <a href="index.html#contact" class="cta-btn">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Zevon</h4>
+                    <p>Your trusted partner for luxury gifting</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/_zevon._8" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:zevon.gift@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zevon. All rights reserved. | Mukkam, Calicut</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, var(--dark-color) 0%, #2d2d2d 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: #ddd;
+        }
+
+        .products-page {
+            padding: 60px 20px;
+            background: white;
+        }
+
+        .filter-section {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 10px 25px;
+            border: 2px solid var(--border-color);
+            background: white;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+            color: var(--text-color);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-color);
+            color: var(--dark-color);
+            border-color: var(--primary-color);
+        }
+
+        .products-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-item {
+            border: 2px solid var(--border-color);
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-item:hover {
+            border-color: var(--primary-color);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+            transform: translateY(-10px);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 180px;
+            background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+
+        .product-img.jewelry-img {
+            background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+            color: white;
+        }
+
+        .product-img.gift-img {
+            background: linear-gradient(135deg, #4169e1 0%, #1e90ff 100%);
+            color: white;
+        }
+
+        .product-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark-color);
+        }
+
+        .category-badge {
+            display: inline-block;
+            background: #f0f0f0;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .description {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            flex-grow: 1;
+            line-height: 1.5;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .add-btn {
+            background: var(--primary-color);
+            color: var(--dark-color);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .add-btn:hover {
+            background: #e5c158;
+            transform: scale(1.05);
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, var(--dark-color) 0%, #2d2d2d 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            color: #ddd;
+        }
+
+        @media (max-width: 768px) {
+            .products-list {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                gap: 1.5rem;
+            }
+
+            .filter-section {
+                gap: 0.5rem;
+                margin-bottom: 2rem;
+            }
+
+            .filter-btn {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+
+    <script src="script.js"></script>
+    <script>
+        let lastProductCount = 0;
+
+        // Load products from localStorage
+        window.addEventListener('DOMContentLoaded', () => {
+            loadProductsFromAdmin();
+            setupFilters();
+            
+            // Check for product changes every 2 seconds
+            setInterval(checkProductUpdates, 2000);
+        });
+
+        function checkProductUpdates() {
+            const products = JSON.parse(localStorage.getItem('zevonProducts')) || [];
+            
+            // If product count changed, reload
+            if (products.length !== lastProductCount) {
+                lastProductCount = products.length;
+                loadProductsFromAdmin();
+                setupFilters();
+            }
+        }
+
+        function loadProductsFromAdmin() {
+            const products = JSON.parse(localStorage.getItem('zevonProducts')) || [];
+            const container = document.querySelector('.products-list');
+            
+            lastProductCount = products.length;
+
+            if (products.length > 0) {
+                container.innerHTML = '';
+                products.forEach(product => {
+                    const iconClass = product.image || (product.category === 'jewelry' ? 'fas fa-gem' : product.category === 'gift-sets' ? 'fas fa-gift' : 'fas fa-car');
+                    const bgClass = product.category === 'jewelry' ? 'jewelry-img' : product.category === 'gift-sets' ? 'gift-img' : '';
+                    
+                    // Check if image is a data URL (uploaded image) or icon class
+                    let imageHtml;
+                    if (product.image && product.image.startsWith('data:')) {
+                        imageHtml = `<img src="${product.image}" style="width: 100%; height: 100%; object-fit: cover;">`;
+                    } else {
+                        imageHtml = `<i class="${iconClass}"></i>`;
+                    }
+                    
+                    const productCardHTML = `
+                        <div class="product-item" data-category="${product.category}">
+                            <div class="product-img ${bgClass}" style="position: relative; overflow: hidden;">
+                                ${imageHtml}
+                            </div>
+                            <h3>${product.name}</h3>
+                            <p class="category-badge">${product.category}</p>
+                            <p class="description">${product.description}</p>
+                            <p class="price">₹${product.price.toLocaleString()}</p>
+                            <button class="add-btn" onclick="addToCart('${product.name}', ${product.price})">Add to Cart</button>
+                        </div>
+                    `;
+                    
+                    container.innerHTML += productCardHTML;
+                });
+            }
+        }
+
+        // Product filtering
+        function setupFilters() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const productItems = document.querySelectorAll('.product-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    productItems.forEach(item => {
+                        if (filterValue === 'all') {
+                            item.style.display = 'flex';
+                        } else {
+                            if (item.getAttribute('data-category') === filterValue) {
+                                item.style.display = 'flex';
+                            } else {
+                                item.style.display = 'none';
+                            }
+                        }
+                    });
+                });
+            });
+        }
+
+        // Add to cart functionality
+        function addToCart(productName, price) {
+            alert(`${productName} (₹${price}) has been added to your cart!\n\nPlease contact us to complete your purchase:\nemail: zevon.gift@gmail.com`);
+        }
+
+        // Setup filters after products load
+        window.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                setupFilters();
+            }, 100);
+        });
+    </script>
+</body>
+</html>
